@@ -24,3 +24,4 @@ result(x, y)
 ![Output](Functions-Modulo%20Calculator.png)
 
 ## Result
+Thus the program is successfully executed.
