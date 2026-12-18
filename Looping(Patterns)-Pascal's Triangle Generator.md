@@ -43,4 +43,4 @@ for i in range(n):
 ![Output](Looping%28Patterns%29-Pascal%27s%20Triangle%20Generator.png)
 
 ## Result
-
+Thus the program is successfully executed.
