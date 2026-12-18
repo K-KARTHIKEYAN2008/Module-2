@@ -20,3 +20,4 @@ print(f(x, y))
 ![Output](Lambda%20Function-Addition%20of%20Two%20Numbers.png)
 
 ## Result
+Thus the program is successfully executed.
