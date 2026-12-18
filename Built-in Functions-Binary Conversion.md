@@ -18,3 +18,4 @@ print(bin(a))
 ![Output](Built-in%20Functions-Binary%20Conversion.png)
 
 ## Result
+Thus the program is successfully executed.
